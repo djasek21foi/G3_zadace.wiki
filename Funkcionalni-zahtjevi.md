@@ -1,7 +1,7 @@
 |**Identifikator** | 1              |
 |------------------|-------------------|
 |**Zahtjev**       |Implementacija prijave|
-|**Obrazloženje**  | Prijava korisnika na aplikaciju uz pomoć koje će izvršavati svoje funckije unutar nje. Važno je osigurati da postupak prijave bude siguran i pouzdan, kako bi se spriječilo neovlašteno korištenje aplikacije ili web stranice.|    
+|**Obrazloženje**  | Prijava korisnika na aplikaciju uz pomoć koje će izvršavati svoje funkcije unutar nje. Važno je osigurati da postupak prijave bude siguran i pouzdan, kako bi se spriječilo neovlašteno korištenje aplikacije ili web stranice.|    
 |**Način provjere**| Provjera ispravnosti unesenih podataka te povratna informacija ukoliko su podaci više od tri puta krivo uneseni.|
 |**Prioritet**     | 1                  |
 |Izvor/Porijeklo   |Korisnički zahtjev  | 
