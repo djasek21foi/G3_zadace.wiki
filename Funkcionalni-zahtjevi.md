@@ -55,6 +55,13 @@
 |**Prioritet**     | 3 |
 |Izvor/Porijeklo   |Korisnički zahtjev | 
 
+|**Identifikator** | 8      |
+|------------------|-------------------|
+|**Zahtjev**       |Dodavanje i brisanje studenata, nastavnika|
+|**Obrazloženje**  |Prije nego što se student može dodati u sustav, potrebno je prikupiti sve potrebne podatke o studentu. Ako se student odluči ispisati iz fakulteta, prije brisanja podataka, potrebno je provjeriti ima li student otvorenih računa ili obveza prema fakultetu te je potrebno riješiti sve te obveze prije brisanja podataka. Nakon brisanja podataka, student više neće biti dostupan u sustavu, a administrator i drugi korisnici neće imati pristup podacima o tom studentu. Ako dođe do promjena nastavnika potrebno je također sve bitne informacije evidentirati i/ili obrisati.|    
+|**Način provjere**| Provjera imena i prezimena student te jmbag studenta, provjera korisničkih podataka nastavnika|
+|**Prioritet**     | 3 |
+|Izvor/Porijeklo   |Korisnički zahtjev | 
 
 
 
