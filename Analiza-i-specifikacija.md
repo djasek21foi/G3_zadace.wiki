@@ -1,4 +1,3 @@
-**Korisnički zahtjevi**
 |RBR.|Naziv poglavlja|Upute|
 |----|---------------|-----|
 |1.  |**UVOD**       |
@@ -8,7 +7,9 @@
 |2.1.|**PERSPEKTIVA PROIZVODA**|C#, Net Framework 4.8, Microsoft SQL|
 |2.2.|**FUNKCIJA PROIZVODA**| Treba sadržavati osnovne podatke studenta, mogućnost evidencije studenta kao i njegove bodove iz svakih aktivnosti, mogućnosti unosa. Također model praćenje prema kojemu će automatski ocijeniti studente prema njegovim kriterijima. Nakon što se zaključe ocijene i unosu svi podaci postojat će mogućnost završnog ispisa podataka za studenta.
 |2.3.|**Karakteristike korisnika**| Imamo dva ključna korisnika koja će koristiti softversko rješenje. Aplikacija će biti namijenjena primarno nastavnicima, a moći će ju koristiti i studenti. *Nastavnici su odgovorni za kreiranje i implementaciju nastavnih programa, pripremu lekcija, vođenje razreda, ocjenjivanje i procjenu studenata. *Studenti će moći pratiti svoj napredak pomoću aplikacije te na kraju vidjeti svoju konačnu ocjenu.
-|2.4.|**Ograničenja**| Unutar same aplikacije postojat će nekoliko ograničenja. 1. Ograničenje pristup evidencijama 
+|2.4.|**Ograničenja**| Unutar same aplikacije postojat će nekoliko ograničenja. 1.Ograničenja unutar aplikacije <br>1.1. Ograničenje pristup evidencijama <br>1.2. Upis ocjene studentima ukoliko su postignuti svi uvjeti i kriteriji <br>1.3. Pravo na potpis ukoliko su postignuti svi uvjeti <br> 2. Ograničenja izvan aplikacije <br> 2.1. Sigurnost korisnika i korištenja aplikacije <br> 2.2. Prilagodljivost aplikacije <br> 2.3. Performanse i funkcionalnosti
+|2.5.|**Pretpostavke i ovisnost** | Ukoliko se zakonski propisi promijene, aplikacija se mora prilagoditi tim promjenama. Naš softver ovisi o API-ju, što znači da ćemo biti obvezni ažurirati i napraviti promijene unutar softvera ako se pojavi nova verzija API-ja. Ukratko, naš sustav mora biti prilagododljiv vanjskim čimbenicima.
+|2.6.| **Ostalo**| Performansa sustava mora biti prilagodljivi količini podataka koje naš korisnik unosi, želi obuhvatiti. Ukratko, naš sustav mora biti prilagodljiv svim korisničkim zahtjevima.
 
 
                                                                     
